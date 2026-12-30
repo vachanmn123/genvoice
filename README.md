@@ -17,7 +17,7 @@ Genvoice is a privacy-first, client-side invoice management app for freelancers 
 
 1. **Clone the repo:**
    ```sh
-   git clone https://github.com/yourusername/invoice-generator.git
+   git clone https://github.com/vachanmn123/genvoice.git
    cd invoice-generator
    ```
 
